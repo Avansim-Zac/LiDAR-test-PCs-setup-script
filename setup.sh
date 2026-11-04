@@ -34,6 +34,7 @@ sudo apt-get update -y
 echo "--> Installing C++ toolchain and kernel headers..."
 sudo apt-get install -y build-essential cmake git gdb \
     flex bison libssl-dev libelf-dev linux-headers-$(uname -r)
+# linux-headers-5.15.0-1079-intel-iotg
 
 # --------------------------------------------------------
 # 3. Install Code::Blocks IDE & C++ GUI Libraries
