@@ -92,6 +92,12 @@ sudo apt-get install -y xorg xserver-xorg libx11-dev libgl1-mesa-dev
 # Installing popular cross-platform C++ frameworks for GUI/Text/Windowing
 sudo apt-get install -y libsdl2-dev libsfml-dev
 
+echo "--> Downloading Virtual Display and Creating Config..."
+# Setup X11 for virtual display
+sudo apt update && sudo apt install xserver-xorg-video-dummy
+sudo mkdir -p /usr/share/X11/xorg.conf.d
+sudo curl -fsSL https://raw.githubusercontent.com/Avansim-Zac/LiDAR-test-PCs-setup-script/main/xorg.conf
+
 # --------------------------------------------------------
 # 7. Audio Capabilities (Voice & SFX .WAV playback)
 # --------------------------------------------------------
